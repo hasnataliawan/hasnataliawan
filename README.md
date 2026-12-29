@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hasnataliawan"><img src="https://img.shields.io/badge/LinkedIn-hasnataliawan-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://hasnat-awan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hasnat--awan.vercel.app-56622A?logo=vercel&logoColor=white" alt="Portfolio"></a>
   <img src="https://img.shields.io/badge/Based_in-Joensuu,_Finland-56622A" alt="Based in Joensuu, Finland">
   <img src="https://img.shields.io/badge/Open_to-AI_automation_internships_2027-7D8B42" alt="Open to AI automation internships in 2027">
 </p>
